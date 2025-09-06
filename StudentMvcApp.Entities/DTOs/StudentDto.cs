@@ -15,5 +15,4 @@ namespace StudentMvcApp.Entities.DTOs
         public string Course { get; set; } = string.Empty;
     }
 
-
 }
